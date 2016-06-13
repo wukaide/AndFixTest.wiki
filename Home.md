@@ -8,7 +8,7 @@ Welcome to the AndFixTest wiki!
 ![](https://github.com/wukaide/AndFixTest/blob/master/app/src/main/images/yuanli.png)
 # 方法替换过程
 ![](https://github.com/wukaide/AndFixTest/blob/master/app/src/main/images/tihuan.png)
-# # .apatch文件生成
+## .apatch文件生成
 在cmd下输入
 apkpatch.bat -f new.apk -t old.apk -o xxx -k xxx -p xxx -a ckb -e xxx
 
